@@ -1,0 +1,6 @@
+{
+  "name": "Cessi Triplett — Estate Sales & Personal Concierge Services",
+  "description": "Curated estate sales, online vintage finds, and personalized concierge services in Springfield, Missouri. Serving with faith, integrity, and care.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
